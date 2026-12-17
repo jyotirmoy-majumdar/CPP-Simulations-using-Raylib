@@ -10,9 +10,10 @@ A 2D gravitational simulation of Jupiter, Saturn, and Uranus, built using **C++ 
 - Fixed-timestep physics simulation.
 - Real-time position, velocity, and FPS display.
 
- ## Simulation Demo
 
-[Watch the Three Body Problem Simulation](3%20Body%20Problem.mp4)
+### Simulation Demo
+
+![Three Body Problem](./three-body-problem.gif.gif)
 
 ### Technologies
 - C++
