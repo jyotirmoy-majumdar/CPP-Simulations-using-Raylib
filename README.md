@@ -13,7 +13,7 @@ A 2D gravitational simulation of Jupiter, Saturn, and Uranus, built using **C++ 
 
 ### Simulation Demo
 
-![Three Body Problem](./three-body-problem.gif.gif)
+![Three Body Problem](./three-body-problem.gif)
 
 ### Technologies
 - C++
