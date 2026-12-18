@@ -1,21 +1,31 @@
-# C++ Simulations with Raylib
+# Three Body Problem Simulation
 
-**Where mathematics meets motion, physics meets programming, and equations come to life.**
+A 2D gravitational simulation of Jupiter, Saturn, and Uranus, built using **C++ and Raylib**.
 
-Welcome to my collection of interactive simulations, built using C++ and the Raylib graphics library.
-
-This repository is a space for experimenting with real-world concepts, exploring mathematical ideas, and turning complex systems into visual experiences.
-
-From gravitational interactions to fascinating physical phenomena, each project is an opportunity to learn, experiment, and understand how the world works through code.
-
-## Simulations
-
-### 01. Three Body Problem
-Three celestial bodies. Mutual gravitational attraction. An unpredictable dance governed by physics.
-
-An exploration of one of classical mechanics' most fascinating problems.
+### Features
+- Three-body gravitational interaction.
+- Centre of Mass calculation and camera tracking.
+- Orbital trails and planet glow effects.
+- Collision detection and visual feedback.
+- Fixed-timestep physics simulation.
+- Real-time position, velocity, and FPS display.
 
 
----
+### Simulation Demo
+
+![Three Body Problem](./three-body-problem.gif.gif)
+
+### Technologies
+- C++
+- Raylib
+- Raymath
+
+### Physics
+The simulation uses Newtonian gravitational principles, softened gravity, vector mathematics, and semi-implicit Euler integration.
+
+Masses and distances are scaled for visual simulation and are not SI measurements.
+
+### Purpose
+This project explores gravitational interactions, orbital motion, collision detection, and the mathematics behind the three-body problem.
 
 **Jyotirmoy Majumdar**
